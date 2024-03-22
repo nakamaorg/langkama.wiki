@@ -25,7 +25,7 @@ let me cook factorial(n) {
 loncina(factorial(5)); bs Outputs: 120
 ```
 
-More examples can be found inside of the [scripts](/nakamaorg/langkama/tree/main/langkama/) directory.
+More examples can be found inside of the [langkama](/nakamaorg/langkama/tree/main/langkama/) directory.
 
 ---
 
