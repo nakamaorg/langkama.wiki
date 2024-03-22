@@ -25,4 +25,12 @@ let me cook factorial(n) {
 loncina(factorial(5)); bs Outputs: 120
 ```
 
-More examples can be found inside of the [scripts](./scripts/) directory.
+More examples can be found inside of the [scripts](/nakamaorg/langkama/tree/main/langkama/) directory.
+
+---
+
+Before diving into the whimsical world of LangKama, you need to set up your environment. LangKama runs off the JavaScript engine, so ensure you have Node.js installed on your machine.
+
+The project comes with a bin script ([langkama.js](/nakamaorg/langkama/tree/main/bin/langkama.js)) that when run with no arguments, presents you with a REPL to play with, and when run with a file path as argument, interpret the LangKama script within the said file.
+
+You can add support to LangKama in your VSCode editor by installing [this extension](https://marketplace.visualstudio.com/items?itemName=Eoussama.nakama-realm).
