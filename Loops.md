@@ -5,15 +5,15 @@ LangKama supports looping constructs to facilitate repeated execution of code bl
 LangKama uses the `cook until` syntax for loop statements, which repeatedly executes a block of code as long as the given condition is true. The condition is checked before each iteration of the loop.
 
 ```php
-hear me out index is 0;
-hear me out sum is 0;
+hear me out index is 0.
+hear me out sum is 0.
 
 cook until (index = 10) {
-  sum is sum + index;
-  index is index + 1;
+  sum is sum + index.
+  index is index + 1.
 }
 
-reda sum;  bs Outputs 45, the sum of numbers 0 through 9
+reda sum.  bs Outputs 45, the sum of numbers 0 through 9
 ```
 
 This loop initializes two variables, index, and sum, then iteratively adds index to sum until index equals 10, demonstrating a common use case for loops in aggregating or modifying values over time.
@@ -25,7 +25,7 @@ Like conditionals, loops in LangKama require an open brace `{` immediately follo
 
 ```php
 cook until (W)
-  loncina("this should not be reached");
+  loncina("this should not be reached").
 }
 bs This will raise an ExpectedOpenBraceError due to the missing '{'
 ```
