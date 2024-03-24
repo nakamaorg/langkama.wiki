@@ -6,8 +6,8 @@ In LangKama, you can declare variables without initializing them, and by default
 
 ### Example:
 ```php
-hear me out myVar1;
-hear me out myVar2 is bruh;
+hear me out myVar1.
+hear me out myVar2 is bruh.
 ```
 
 When a variable is declared but not assigned any value, LangKama automatically assigns a null value to it. This behavior ensures that variables are always in a defined state, preventing reference errors commonly seen in other programming languages.
@@ -23,7 +23,7 @@ To add a single-line comment in LangKama, prepend your comment with `bs`. The La
 ```php
 bs This is a single-line comment in LangKama
 bs The following line of code is commented out and will not execute
-bs reda unusedVariable is 10;
+bs reda unusedVariable is 10.
 ```
 
 ### But what about multi-line comments?
