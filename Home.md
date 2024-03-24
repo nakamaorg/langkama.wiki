@@ -15,10 +15,10 @@ let me cook factorial(n) {
     val is n * factorial(n - 1).
   }
 
-  reda val;
+  reda val.
 }
 
-loncina(factorial(5)); bs Outputs: 120
+loncina(factorial(5)). bs Outputs: 120
 ```
 
 More examples can be found inside of the [langkama](/nakamaorg/langkama/tree/main/langkama/) directory.
