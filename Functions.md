@@ -6,7 +6,7 @@ To define a function in LangKama, use the `let me cook` keyword, followed by the
 
 ```php
 let me cook add(a, b) {
-  reda a + b;
+  reda a + b.
 }
 ```
 
@@ -16,7 +16,7 @@ This defines a function named `add` that takes two parameters, a and b, and retu
 To invoke a function, simply call it by its name followed by the arguments enclosed in parentheses.
 
 ```php
-add(1, 2);
+add(1, 2).
 ```
 
 This calls the `add` function with arguments `1` and `2`, and the function returns the sum `3`.
