@@ -6,22 +6,22 @@ LangKama provides a flexible and intuitive approach to variable management, allo
 Variables in LangKama can be declared without an initial value. By default, such variables are assigned `bruh` (null).
 
 ```php
-hear me out var;
+hear me out var.
 ```
 
 ### Declaration With Value
 Variables can also be declared with an initial value. The syntax `hear me out` is used for declaration, followed by the variable name, the `is` keyword, and the value.
 
 ```php
-hear me out var is 123;
+hear me out var is 123.
 ```
 
 ## Reassignment
 Variables in LangKama can be reassigned to new values after their initial declaration.
 
 ```php
-hear me out name is "Lang";
-name is "Kama";
+hear me out name is "Lang".
+name is "Kama".
 ```
 
 ## Error Handling
@@ -33,7 +33,7 @@ LangKama includes error handling for various scenarios related to variable manag
 This error occurs when a variable declaration is missing an identifier.
 
 ```php
-hear me out;  bs Missing variable name
+hear me out.  bs Missing variable name
 ```
 
 ### MissingEqualsError
@@ -41,7 +41,7 @@ hear me out;  bs Missing variable name
 Triggered when the declaration syntax is incomplete, specifically if the declaration lacks the assignment part.
 
 ```php
-hear me out var;  bs Missing 'is' and value
+hear me out var.  bs Missing 'is' and value
 ```
 
 ### IncompleteExpressionError
@@ -49,7 +49,7 @@ hear me out var;  bs Missing 'is' and value
 Occurs when an assignment or reassignment statement is incomplete.
 
 ```php
-hear me out var is;  bs Missing value after "is"
+hear me out var is.  bs Missing value after "is"
 ```
 
 ### VariableDefinedError
@@ -57,8 +57,8 @@ hear me out var is;  bs Missing value after "is"
 This error is raised when attempting to declare a variable that has already been declared.
 
 ```php
-hear me out myVar is 1;
-hear me out myVar is 2;  bs Attempting to redeclare "myVar"
+hear me out myVar is 1.
+hear me out myVar is 2.  bs Attempting to redeclare "myVar"
 ```
 
 ### VariableNotDefinedError
@@ -66,5 +66,5 @@ hear me out myVar is 2;  bs Attempting to redeclare "myVar"
 Occurs when trying to use a variable that has not been declared.
 
 ```php
-myVar;  bs "myVar" has not been declared
+myVar.  bs "myVar" has not been declared
 ```
